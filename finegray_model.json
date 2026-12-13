@@ -1,7 +1,6 @@
 {
   "model_type": "Fine-Gray",
   "horizon_months": 12,
-  "training_data": "SYNTHETIC teaching data",
   "landmarks": {
     "1": {
       "month": 1,
