@@ -142,3 +142,24 @@ with st.expander("查看模型计算明细"):
 
 st.divider()
 st.caption(f"{SOFTWARE_NAME} {VERSION} · 请结合模型适用条件及验证结果审慎解读。")
+
+
+st.divider()
+
+st.markdown("""
+<div style="
+    text-align: center;
+    color: #526779;
+    font-size: 14px;
+    line-height: 2;
+    padding: 15px 0 25px 0;
+">
+    <strong>开发单位：</strong>河北省骨科医院<br>
+    <strong>开发人员：</strong>任家辰、李秀婷、朱燕宾、刘梦圆<br>
+    <strong>联系方式：</strong>
+    <a href="mailto:37400525@hebmu.edu.cn"
+       style="color: #16788A; text-decoration: none;">
+       37400525@hebmu.edu.cn
+    </a>
+</div>
+""", unsafe_allow_html=True)
